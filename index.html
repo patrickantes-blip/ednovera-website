@@ -1,9 +1,8 @@
 <!doctype html>
 <!-- site-config
   Facebook page URL: https://www.facebook.com/ednoverasoftware/
-  QR image: pending (GCash QR Ph activation)
-  Mac download link: downloads/mac/ (placeholder; real DMG pending Patrick's MacBook test)
-  Microsoft Store link: https://apps.microsoft.com/detail/9NGK07RNHCGH (configured)
+  Microsoft Store link: https://apps.microsoft.com/detail/9NGK07RNHCGH
+  Mac download link: https://github.com/patrickantes-blip/ednovera-website/releases/download/mac-2.1.2/Ednovera_2.1.2_universal.dmg
 -->
 <html lang="en">
 <head>
@@ -19,7 +18,7 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body data-mac="soon">
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <nav aria-label="Main navigation" class="nav-inner">
@@ -50,10 +49,10 @@
 </div>
 <div class="hero-platforms">
 <span class="platform"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><rect height="8" width="8" x="3" y="3"></rect><rect height="8" width="8" x="13" y="3"></rect><rect height="8" width="8" x="3" y="13"></rect><rect height="8" width="8" x="13" y="13"></rect></svg>Windows 10 and 11</span>
-<span class="platform"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="18" x="3" y="4"></rect><path d="M1 20h22"></path></svg>MacBook and iMac with Apple chip</span>
+<span class="platform"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><rect height="12" rx="2" width="18" x="3" y="4"></rect><path d="M1 20h22"></path></svg>Mac with Intel or Apple chip</span>
 </div>
 <div class="hero-price">
-<span class="price-caption">Launch price</span><strong class="price-current">₱599</strong><span class="price-original">₱799</span><span class="price-caption">per school year</span>
+<span class="price-caption">Launch price</span><strong class="price-current">₱599</strong><span class="price-original">₱799</span><span class="price-caption">per teacher, per school year</span>
 </div>
 </div>
 <div class="hero-art">
@@ -160,7 +159,7 @@
 <div class="privacy-features">
 <div class="privacy-card"><strong>No cloud account</strong><p class="privacy-card-text">Nothing is uploaded. You don't need to sign in online.</p></div>
 <div class="privacy-card"><strong>Automatic backups</strong><p class="privacy-card-text">Encrypted backup copies are saved in your Documents folder.</p></div>
-<div class="privacy-card"><strong>Online only when you choose</strong><p class="privacy-card-text">It goes online only when you check for updates.</p></div>
+<div class="privacy-card"><strong>Windows update checks</strong><p class="privacy-card-text">When online, Ednovera checks the Microsoft Store once a day for a newer version.</p></div>
 <div class="privacy-card"><strong>Auto-lock</strong><p class="privacy-card-text">Locks when your laptop sleeps or you leave it idle.</p></div>
 </div>
 </section>
@@ -179,16 +178,23 @@
 </div>
 <div class="download-card">
 <div class="mac-card-heading"><svg aria-hidden="true" fill="none" height="34" stroke="#1F63D8" stroke-width="1.8" viewbox="0 0 24 24" width="34"><rect height="12" rx="2" width="18" x="3" y="4"></rect><path d="M1 20h22"></path></svg><h3 class="platform-title">Mac</h3>
-<span class="mac-soon mac-badge">COMING SOON</span></div>
-<p class="platform-description">MacBook Air, MacBook Pro or iMac with an Apple chip (M1 or newer), macOS 11 Big Sur or later. Checks for updates with one click.</p>
-
-<a class="mac-ready platform-mac" href="downloads/mac/">Download for Mac (.dmg)</a>
-<p class="mac-ready mac-guide">First time only: if your Mac says it can't check the app, open System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>. <a href="mac-help.html">Step-by-step guide</a></p>
-
-
-<a class="mac-soon platform-follow" href="https://www.facebook.com/ednoverasoftware/">Follow us to know when it's ready</a>
-
+<span class="mac-badge">Early access</span></div>
+<p class="platform-description">Intel or Apple chip · macOS 11 or later</p>
+<a class="platform-mac" href="https://github.com/patrickantes-blip/ednovera-website/releases/download/mac-2.1.2/Ednovera_2.1.2_universal.dmg">Download for Mac (.dmg)</a>
+<p class="mac-guide">Version 2.1.2 · Early access · 19.9 MB</p>
+<p class="mac-guide"><a href="mac-help.html">How to open it the first time</a></p>
 </div>
+</div>
+</section>
+
+<section class="release-notes" aria-labelledby="release-title">
+<div class="content-card">
+<h2 id="release-title">What's new in 2.1.2</h2>
+<ul>
+<li>The Table of Specifications (TOS) fills itself.</li>
+<li>Set up, print and check answer sheets step by step.</li>
+<li>See update alerts on Windows and find help from the Home screen.</li>
+</ul>
 </div>
 </section>
 
@@ -197,11 +203,11 @@
 <div class="pricing-inner">
 <div class="pricing-copy">
 <h2 class="pricing-title">One price for the whole school year</h2>
-<p class="feature-description">Try everything free first. Buy only when you've seen it work with your own class.</p>
+<p class="feature-description">Everyone can try all features free for 30 days.</p>
 <ol class="pricing-steps">
-<li>Install Ednovera free on your Windows laptop or Mac and start your trial.</li>
-<li>Pay ₱599 by GCash, Maya or any bank app using our QR Ph code.</li>
-<li>Get your licence key by email within 24 hours.</li>
+<li>Install Ednovera and start your free 30-day trial.</li>
+<li><a href="buy.html">Message us to buy</a> and we'll send payment details.</li>
+<li>Get your licence key by email within 24 hours after payment.</li>
 </ol>
 <p class="pricing-group">Buying for several teachers in your school? Email <a href="mailto:hello@ednovera.com">hello@ednovera.com</a>.</p>
 </div>
@@ -213,7 +219,7 @@
 <li>All features and every print record</li>
 <li>Free updates during your school year</li>
 <li>Secretary phone app included</li>
-<li>Free trial before you pay</li>
+<li>Free 30-day trial before you pay</li>
 </ul>
 <a class="pricing-trial" href="#download">Start free trial</a>
 <a class="pricing-buy" href="buy.html">Buy a licence</a>
@@ -224,11 +230,11 @@
 <!-- FAQ -->
 <section class="faq" id="faq">
 <h2 class="faq-title">Questions teachers ask</h2>
-<details class="faq-entry"><summary class="faq-question">Do I need internet?</summary><p class="faq-answer">No. Ednovera works fully offline. You only need internet to install it and when you check for updates.</p></details>
-<details class="faq-entry"><summary class="faq-question">Does it work on a Mac?</summary><p class="faq-answer">Yes, on Macs with an Apple chip (M1 or newer) running macOS 11 or later. Older Intel Macs are not supported yet.</p></details>
+<details class="faq-entry"><summary class="faq-question">Do I need internet?</summary><p class="faq-answer">No. Ednovera works fully offline. You need internet to download Ednovera. On Windows, it checks for updates once a day when online.</p></details>
+<details class="faq-entry"><summary class="faq-question">Does it work on a Mac?</summary><p class="faq-answer">Yes. Ednovera for Mac is in early access and runs on Macs with an Intel or Apple chip and macOS 11 or later.</p></details>
 <details class="faq-entry"><summary class="faq-question">Which grade levels does it support?</summary><p class="faq-answer">Grades 7 to 12, Junior and Senior High School, following DO 015 s. 2026.</p></details>
 <details class="faq-entry"><summary class="faq-question">Is my learners' data safe?</summary><p class="faq-answer">Yes. Records are encrypted and stay on your laptop. Ednovera never uploads them.</p></details>
-<details class="faq-entry"><summary class="faq-question">What happens after the free trial?</summary><p class="faq-answer">Enter a licence key to keep adding records. Your records stay on your laptop either way.</p></details>
+<details class="faq-entry"><summary class="faq-question">What happens after the free 30-day trial?</summary><p class="faq-answer">Enter a licence key to keep adding records. Your records stay on your laptop either way.</p></details>
 <details class="faq-entry"><summary class="faq-question">Is Ednovera made by DepEd?</summary><p class="faq-answer">No. Ednovera is made by an independent Filipino teacher. It follows DepEd's official forms, but it is not affiliated with or endorsed by DepEd.</p></details>
 </section>
 </main>
@@ -241,6 +247,7 @@
 </div>
 <div class="footer-column">
 <a class="footer-link" href="mailto:hello@ednovera.com">hello@ednovera.com</a>
+<a class="footer-link" href="https://www.facebook.com/ednoverasoftware/">Message us on Facebook</a>
 <a class="footer-link" href="privacy.html">Privacy policy</a>
 <span>Not affiliated with the Department of Education.</span>
 <span>© 2026 Ednovera Software Publishing</span>

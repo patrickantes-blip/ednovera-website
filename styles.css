@@ -589,23 +589,19 @@ details summary { cursor: pointer; }
   font-size: 17px;
   text-align: center;
 }
-.platform-follow {
-  margin-top: auto;
-  color: #0E1A2B;
-  text-decoration: none;
-  padding: 14px 20px;
-  border-radius: 12px;
-  font-weight: 700;
-  font-size: 16px;
-  text-align: center;
-  border: 1.5px solid #C7D2E0;
-}
 .mac-guide {
   margin: 0;
   font-size: 14px;
   color: #4A5A70;
   line-height: 1.5;
 }
+.release-notes {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+.release-notes .content-card h2 { margin-top: 0; }
+.release-notes ul { padding-left: 24px; }
 .pricing {
   background: #EAF1FE;
 }
@@ -787,9 +783,7 @@ picture > img {
 .video-play:hover,
 :is(.nav-download, .hero-trial, .platform-store, .pricing-trial):hover,
 .content-button:hover { background: #174EAB; color: #fff; }
-
-body[data-mac="soon"] .mac-ready,
-body[data-mac="ready"] .mac-soon { display: none; }
+.platform-mac:hover { background: #253650; color: #fff; }
 
 .content-page {
   display: flex;
@@ -832,21 +826,6 @@ body[data-mac="ready"] .mac-soon { display: none; }
 .policy { overflow-wrap: break-word; }
 .buy-price { font-size: 20px; }
 .buy-steps { padding-left: 24px; }
-
-.qr-placeholder {
-  display: grid;
-  width: min(100%, 240px);
-  min-height: 136px;
-  box-sizing: border-box;
-  place-items: center;
-  padding: 16px;
-  text-align: center;
-  border: 2px dashed #6B7A90;
-  border-radius: 12px;
-  color: #4A5A70;
-  background: #F5F8FC;
-  font-weight: 600;
-}
 
 .content-button {
   display: inline-flex;
